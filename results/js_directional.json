@@ -1,0 +1,251 @@
+{
+  "n": 5999,
+  "switches": 700,
+  "losses": 152,
+  "counts": {
+    "raw": {
+      "1": {
+        "slots": 59,
+        "captured": 31,
+        "captured_losses": 12
+      },
+      "5": {
+        "slots": 299,
+        "captured": 169,
+        "captured_losses": 48
+      },
+      "10": {
+        "slots": 599,
+        "captured": 349,
+        "captured_losses": 74
+      },
+      "20": {
+        "slots": 1199,
+        "captured": 553,
+        "captured_losses": 114
+      }
+    },
+    "compact": {
+      "1": {
+        "slots": 59,
+        "captured": 48,
+        "captured_losses": 14
+      },
+      "5": {
+        "slots": 299,
+        "captured": 248,
+        "captured_losses": 55
+      },
+      "10": {
+        "slots": 599,
+        "captured": 435,
+        "captured_losses": 80
+      },
+      "20": {
+        "slots": 1199,
+        "captured": 556,
+        "captured_losses": 115
+      }
+    },
+    "tiny": {
+      "1": {
+        "slots": 59,
+        "captured": 50,
+        "captured_losses": 16
+      },
+      "5": {
+        "slots": 299,
+        "captured": 261,
+        "captured_losses": 64
+      },
+      "10": {
+        "slots": 599,
+        "captured": 472,
+        "captured_losses": 107
+      },
+      "20": {
+        "slots": 1199,
+        "captured": 592,
+        "captured_losses": 134
+      }
+    },
+    "tab": {
+      "1": {
+        "slots": 59,
+        "captured": 50,
+        "captured_losses": 16
+      },
+      "5": {
+        "slots": 299,
+        "captured": 263,
+        "captured_losses": 61
+      },
+      "10": {
+        "slots": 599,
+        "captured": 466,
+        "captured_losses": 98
+      },
+      "20": {
+        "slots": 1199,
+        "captured": 563,
+        "captured_losses": 121
+      }
+    },
+    "cnn": {
+      "1": {
+        "slots": 59,
+        "captured": 52,
+        "captured_losses": 15
+      },
+      "5": {
+        "slots": 299,
+        "captured": 271,
+        "captured_losses": 64
+      },
+      "10": {
+        "slots": 599,
+        "captured": 488,
+        "captured_losses": 106
+      },
+      "20": {
+        "slots": 1199,
+        "captured": 605,
+        "captured_losses": 134
+      }
+    },
+    "negative_first": {
+      "1": {
+        "slots": 59,
+        "captured": 48,
+        "captured_losses": 13
+      },
+      "5": {
+        "slots": 299,
+        "captured": 242,
+        "captured_losses": 50
+      },
+      "10": {
+        "slots": 599,
+        "captured": 415,
+        "captured_losses": 77
+      },
+      "20": {
+        "slots": 1199,
+        "captured": 573,
+        "captured_losses": 102
+      }
+    }
+  },
+  "paired_contrasts_at_ten_percent": {
+    "tiny_minus_raw": {
+      "captured": {
+        "net": 123,
+        "points": 17.571428571428573,
+        "interval": [
+          14.918718427903409,
+          21.167883211678827
+        ]
+      },
+      "captured_losses": {
+        "net": 33,
+        "points": 21.710526315789473,
+        "interval": [
+          12.706666941535419,
+          29.113924050632907
+        ]
+      }
+    },
+    "tiny_minus_negative_first": {
+      "captured": {
+        "net": 57,
+        "points": 8.142857142857142,
+        "interval": [
+          5.864036107236948,
+          10.869565217391308
+        ]
+      },
+      "captured_losses": {
+        "net": 30,
+        "points": 19.736842105263158,
+        "interval": [
+          12.422360248447205,
+          27.27272727272727
+        ]
+      }
+    },
+    "tiny_minus_tab": {
+      "captured": {
+        "net": 6,
+        "points": 0.8571428571428571,
+        "interval": [
+          -0.8208215430166995,
+          4.122176752970801
+        ]
+      },
+      "captured_losses": {
+        "net": 9,
+        "points": 5.921052631578948,
+        "interval": [
+          0.6059693318729396,
+          12.214152342248331
+        ]
+      }
+    },
+    "cnn_minus_raw": {
+      "captured": {
+        "net": 139,
+        "points": 19.857142857142858,
+        "interval": [
+          16.93957978686193,
+          23.442136498516312
+        ]
+      },
+      "captured_losses": {
+        "net": 32,
+        "points": 21.05263157894737,
+        "interval": [
+          12.345679012345679,
+          28.666666666666664
+        ]
+      }
+    },
+    "cnn_minus_negative_first": {
+      "captured": {
+        "net": 73,
+        "points": 10.428571428571429,
+        "interval": [
+          7.883142256426539,
+          13.14209994332558
+        ]
+      },
+      "captured_losses": {
+        "net": 29,
+        "points": 19.07894736842105,
+        "interval": [
+          12.101910828025474,
+          26.900584795321635
+        ]
+      }
+    },
+    "cnn_minus_tab": {
+      "captured": {
+        "net": 22,
+        "points": 3.142857142857143,
+        "interval": [
+          1.2893061809250896,
+          6.5016416631148
+        ]
+      },
+      "captured_losses": {
+        "net": 8,
+        "points": 5.2631578947368425,
+        "interval": [
+          0.0,
+          11.764705882352944
+        ]
+      }
+    }
+  },
+  "draws": 5000,
+  "seed": 20261222
+}

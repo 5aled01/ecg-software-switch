@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import json
 from pathlib import Path
 
 import matplotlib
@@ -200,13 +201,18 @@ def forest():
 
 
 def queue():
-    fig = plt.figure(figsize=(3.36, 2.45))
+    fig = plt.figure(figsize=(3.36, 2.83))
     ax = fig.add_axes([0, 0, 1, 1], xlim=(0, 1), ylim=(0, 1))
     ax.axis("off")
-    methods = ["raw", "compact", "tab", "tiny", "cnn"]
+    methods = ["raw", "negative_first", "compact", "tab", "tiny", "cnn"]
     for i, site in enumerate(sites):
         y0 = 0.953 - 0.454 * i
         rows = {r["method"]: r for r in read(site) if r["comparator"] == "raw"}
+        extra = json.loads((DATA / (site + "_directional.json")).read_text())
+        rule = extra["counts"]["negative_first"]["10"]
+        rows["negative_first"] = dict(
+            captured=rule["captured"], captured_loss=rule["captured_losses"]
+        )
         slots = int(rows["raw"]["slots"])
         ax.text(
             0.006,
@@ -219,7 +225,7 @@ def queue():
         ax.text(0.991, y0, f"{slots} reviewed", ha="right", va="center", size=6.8)
         for j, method in enumerate(methods):
             row = rows[method]
-            y = y0 - 0.078 - 0.072 * j
+            y = y0 - 0.069 - 0.062 * j
             lost = int(row["captured_loss"])
             found = int(row["captured"])
             ax.text(
@@ -227,6 +233,7 @@ def queue():
                 y,
                 [
                     "Threshold proximity",
+                    "Negatives first",
                     "Compact QRS",
                     "Feature ensemble",
                     "Small hybrid",
@@ -240,7 +247,7 @@ def queue():
                 [lost, found - lost, slots - found], [copper, blue, grey]
             ):
                 width = 0.593 * val / slots
-                ax.add_patch(Rectangle((x, y - 0.031), width, 0.062, fc=col))
+                ax.add_patch(Rectangle((x, y - 0.026), width, 0.052, fc=col))
                 ax.text(
                     x + width / 2,
                     y,

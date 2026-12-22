@@ -2,13 +2,13 @@
 
 ## Releases
 
-All study recordings came from open PhysioNet releases. The extracted measurements and aggregate summaries are transformations of subsets of the original data. Follow each release's terms and retain attribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+All study recordings came from open PhysioNet releases. The extracted measurements and aggregate summaries are transformations of subsets of the original data. LUDB has a separate licence below. For the other releases, retain attribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 - Wagner et al., [PTB-XL 1.0.3](https://doi.org/10.13026/kfzx-aw45). Use the 500 Hz records. Map each SCP statement via the release's diagnostic flag and diagnostic class. Keep any ECG with a diagnostic class and assign 1 if any class is CD, including mixed diagnoses. Retain the supplied patient folds.
 - Zheng, Guo and Chu, [ECG-Arrhythmia 1.0.0](https://doi.org/10.13026/wgex-er52). Use the diagnostic codes in each header.
 - Perez Alday et al., [PhysioNet Challenge 2020, 1.0.2](https://doi.org/10.13026/dvyd-kd57). Georgia public training records only.
 - Reyna et al., [2021 Challenge](https://doi.org/10.13026/34va-7q14). The expanded proxy in prepare.py adds nine codes from the [official scored and unscored mappings](https://github.com/physionetchallenges/evaluation-2021). This is a study-specific mapping, not an adjudicated clinical endpoint.
-- Kalyakulina et al., [LUDB 1.0.1](https://doi.org/10.13026/eegm-h675). Prior recordings used only for duplicate exclusion.
+- Kalyakulina et al., [LUDB 1.0.1](https://doi.org/10.13026/eegm-h675). The 200 previously examined recordings were used for duplicate exclusion and a separate QRS measurement check. They did not enter classifier training or the external review samples. The LUDB results contain information from the Lobachevsky University Electrocardiography Database, made available under the [Open Data Commons Attribution License v1.0](https://opendatacommons.org/licenses/by/1-0/). Automated durations, errors and matched-beat summaries are derived quantities.
 
 The paired measurements use [ECGdeli](https://pypi.org/project/ecgdeli/1.0.0/) and [wavedet](https://pypi.org/project/wavedet/0.1.0/) through the study adapter. Use the original data resources to obtain recordings independently.
 
