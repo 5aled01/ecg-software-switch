@@ -1,4 +1,4 @@
-# Auditing ECG classifier decisions after a change in measurement software
+# Effect of switching ECG measurement software on the classification of conduction disturbances
 
 Research code for the paired ECGdeli → wavedet experiment. We kept one conduction-disturbance classifier and its operating threshold fixed while changing the program that supplied its measurements. We then tested whether a small model could find changed decisions within a fixed review budget.
 
@@ -62,6 +62,6 @@ The release covers the main logistic experiment and the small model. Some second
 
 The released scoring functions reproduced the changed, removed, introduced, captured and lost-match counts for both external samples, and the primary and review intervals. A CPU refit in the study environment reproduced the eight original neural weight sets exactly. These checks assess computational reproducibility on the original data. They provide no evidence of clinical safety.
 
-## Acknowledgement
+## Acknowledgements
 
-The underlying recordings are credited in [DATA.md](DATA.md). OpenAI ChatGPT and Codex assisted with coding, documentation and validation. See the respective projects for third-party software licences.
+The author used OpenAI’s ChatGPT and Codex to write and test the analysis code.
