@@ -1,0 +1,17 @@
+cohort,method,removed,restored,reversed_gain,created,new_loss,new_gain,net_proxy_correct
+js,compact,494,91,403,299,254,45,-521
+js,raw,0,0,0,0,0,0,0
+js,tree_student,426,103,323,156,118,38,-300
+js,linear_student,410,86,324,140,105,35,-308
+js,ridge,470,90,380,209,171,38,-423
+js,tab,479,102,377,254,217,37,-455
+js,cnn,530,121,409,140,108,32,-364
+js,tiny,507,120,387,156,123,33,-357
+ga,compact,180,51,129,66,53,13,-118
+ga,raw,0,0,0,0,0,0,0
+ga,tree_student,190,58,132,54,40,14,-100
+ga,linear_student,183,52,131,65,53,12,-120
+ga,ridge,197,55,142,69,56,13,-130
+ga,tab,200,58,142,58,43,15,-112
+ga,cnn,223,70,153,46,33,13,-103
+ga,tiny,214,66,148,52,30,22,-90

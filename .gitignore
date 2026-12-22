@@ -17,3 +17,4 @@ runs/
 *.zip
 *.docx
 *.pdf
+.ruff_cache/
